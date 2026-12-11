@@ -1,0 +1,271 @@
+body {
+    margin: 0;
+    background:
+        linear-gradient(rgba(10, 18, 28, 0.75), rgba(10, 18, 28, 0.85)),
+        url("https://images.unsplash.com/photo-1461360370896-922624d12aa1");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #e8dfc8;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+h1 {
+    color: #c5a45b;
+    font-size: 42px;
+    letter-spacing: 4px;
+    margin-top: 150px;
+}
+
+p {
+    color: #c8c0ad;
+    font-size: 18px;
+}
+
+h1, p {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.author {
+    margin-top: 35px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #c5a45b;
+    opacity: 0.9;
+}
+.explore-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    border: 1px solid #c5a45b;
+    color: #c5a45b;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #c5a45b;
+    color: #101820;
+}
+#archive {
+    min-height: 100vh;
+    padding: 100px 10%;
+    background-color: #151f29;
+}
+
+#archive h2 {
+    color: #c5a45b;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+.archive-intro {
+    max-width: 600px;
+    margin: 20px auto 50px;
+    line-height: 1.8;
+}
+
+.archive-card {
+    border: 1px solid #8e7745;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 650px;
+    text-align: left;
+    background: rgba(255,255,255,0.03);
+    transition: 0.3s;
+}
+
+.archive-card:hover {
+    transform: translateY(-6px);
+    background: rgba(197,164,91,0.1);
+}
+
+.archive-card h3 {
+    color: #c5a45b;
+    letter-spacing: 2px;
+}
+.archive-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 1px solid #8e7745;
+}
+.image-credit {
+    font-size: 11px;
+    color: #a99b7b;
+    font-style: italic;
+    text-align: left;
+}
+
+#home {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.home-content {
+    max-width: 850px;
+}
+
+.archive-label {
+    color: #c5a45b;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+#home h1 {
+    margin-top: 25px;
+}
+
+#home .author {
+    margin-top: 25px;
+}
+.archive-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #8e7745;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 700px;
+    text-align: left;
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.06),
+        rgba(255,255,255,0.01)
+    );
+    transition: 0.4s ease;
+}
+
+.archive-card:hover {
+    transform: translateY(-8px);
+    border-color: #c5a45b;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.archive-card h3 {
+    color: #c5a45b;
+    letter-spacing: 3px;
+    font-size: 20px;
+}
+
+.archive-card img {
+    transition: 0.4s ease;
+}
+
+.archive-card:hover img {
+    transform: scale(1.02);
+}
+
+.archive-number {
+    color: #a99b7b;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+.archive-card h3 {
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(197,164,91,0.35);
+}
+.record-details {
+    margin-top: 20px;
+    border-top: 1px solid rgba(197,164,91,0.3);
+    padding-top: 15px;
+}
+
+.record-details summary {
+    color: #c5a45b;
+    cursor: pointer;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.record-content {
+    padding: 15px 0;
+    animation: fadeIn 0.5s ease;
+}
+
+.record-content h4 {
+    color: #c5a45b;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.record-content p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(10, 18, 28, 0.95);
+    border-bottom: 1px solid rgba(197,164,91,0.3);
+}
+
+.nav-logo {
+    color: #c5a45b;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #e8dfc8;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c5a45b;
+}
+.footer {
+    padding: 45px 20px;
+    background: #0a121c;
+    border-top: 1px solid #8e7745;
+}
+
+.footer h3 {
+    color: #c5a45b;
+    letter-spacing: 3px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+.footer span {
+    color: #a99b7b;
+    font-size: 11px;
+}
